@@ -1,0 +1,8 @@
+# Interdit l affichage du contenu des dossiers
+Options -Indexes
+
+# Protege le fichier .htaccess lui-meme
+<Files .htaccess>
+Order allow,deny
+Deny from all
+</Files>
